@@ -1,0 +1,532 @@
+S
+
+
+
+
+/* ==========================================================================
+   1. RESET & GLOBAL STYLES
+   ========================================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: #fcfbf9; /* Soft off-white, warm background */
+  color: #2b2b2b;
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   2. HEADER & NAVIGATION BAR
+   ========================================================================== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 5%;
+  background-color: #ffffff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05); /* Subtle bottom shadow */
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* ==========================================================================
+   3. LOGO STYLING ("Winy's CRAVINGS")
+   ========================================================================== */
+.logo {
+  text-decoration: none;
+  display: flex;
+  align-items: baseline; /* Aligns bottoms of text nicely */
+  gap: 0.4rem;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.logo:hover {
+  opacity: 0.9;
+  transform: translateY(-1px); /* Gentle lift on hover */
+}
+
+/* "Winy's" - Warm & Prominent */
+.logo-primary {
+  font-family: 'Playfair Display', serif; /* Optional serif/script font */
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #c84b31; /* Terracotta / Warm accent red */
+  letter-spacing: -0.5px;
+}
+
+/* "CRAVINGS" - Modern & Spaced */
+.logo-secondary {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 2px; /* Gives it a crisp modern feel */
+  color: #2d4263; /* Deep navy / slate */
+  text-transform: uppercase;
+}
+
+/* ==========================================================================
+   4. NAVIGATION LINKS
+   ========================================================================== */
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #555555;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #c84b31; /* Matches logo accent color on hover */
+}
+
+/* ==========================================================================
+   5. BASIC HERO SECTION & FOOTER
+   ========================================================================== */
+.hero {
+  max-width: 1100px;
+  margin: 4rem auto;
+  padding: 0 2rem;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  color: #2d4263;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #666666;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  margin-top: 4rem;
+  font-size: 0.85rem;
+  color: #888888;
+  border-top: 1px solid #eaeaea;
+}
+
+/* ==========================================================================
+   6. RESPONSIVE DESIGN (MOBILE PHONES)
+   ========================================================================== */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .nav-links {
+    gap: 1.25rem;
+  }
+  
+  .logo-primary {
+    font-size: 1.5rem;
+  }
+  
+  .logo-secondary {
+    font-size: 0.75rem;
+  }
+}
+/* RESET & BASE STYLES */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #fcfbf9;
+  color: #2b2b2b;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 5%;
+  background-color: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+  text-decoration: none;
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+}
+
+.logo-primary {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #c84b31;
+}
+
+.logo-secondary {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #2d4263;
+  text-transform: uppercase;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #555555;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding-bottom: 4px;
+  transition: color 0.2s ease, border-bottom 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #c84b31;
+  border-bottom: 2px solid #c84b31; /* Underlines the active page tab */
+}
+
+/* PAGE CONTENT */
+.page-content {
+  flex: 1;
+  padding: 4rem 1.5rem;
+  text-align: center;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.page-content h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  color: #2d4263;
+  margin-bottom: 0.75rem;
+}
+
+.section-intro {
+  color: #666666;
+  max-width: 600px;
+  margin: 0 auto 2.5rem auto;
+}
+
+/* HERO SECTION (HOME) */
+.hero-section h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.6rem;
+  color: #2d4263;
+  margin-bottom: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.8rem 1.8rem;
+  background-color: #c84b31;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background-color: #a83a22;
+}
+
+/* CARDS & CONTACT BOX */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid #eaeaea;
+  text-align: left;
+}
+
+.card h3 {
+  color: #2d4263;
+  margin-bottom: 0.5rem;
+}
+
+.contact-box {
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: 12px;
+  border: 1px solid #eaeaea;
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: left;
+  line-height: 2;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+
+.profile-container {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%; /* Makes the image a perfect circle */
+  object-fit: cover;  /* Prevents the image from stretching */
+  border: 4px solid #ff6b6b; /* Accent border matching your theme */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); /* Soft shadow */
+}
+/* Section Title */
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+/* Automatic 3-column Responsive Grid */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fix, minimax(260px, 1fr));
+  gap: 25px;
+ max-width: 1100px;
+  margin:0 auto;
+  padding: 0 15px;
+  
+}
+
+/* Individual Menu Card Styling */
+.menu-card {
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  
+}
+
+/* Soft elevation effect when hovering over a card */
+.menu-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+
+/*  image styling */
+.card-image-wrapper {
+ height: 200px;
+ overflow: hidden;
+}
+
+.menu-img {
+  width: 100%;
+  height: 260px;
+  object-fit: contain; /* Prevents food pictures from looking stretched or distorted */
+  transition: transform 0.3s ease;
+ border: radius 12px;
+  object-position: center; /* Ensures the image is centered within the card */
+background:#f8f8f8
+
+}
+
+.menu-card:hover .menu-img {
+  transform: scale(1.05); /* Soft zoom effect on hover */
+}
+
+/* Card details styling */
+.card-content {
+  padding: 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.card-content h3 {
+  margin: 0 0 10px 0;
+  font-size: 1.25rem;
+  color: #333;
+}
+
+.description {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 15px;
+  flex-grow: 1;
+}
+
+.price {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #2e7d32;
+  margin-bottom: 15px;
+}
+
+/* Order Button Styling */
+.order-btn {
+  display: inline-block;
+  background-color: #25D366; /* WhatsApp green button color */
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+.order-btn:hover {
+  background-color: #1ebc57;
+}
+/* Container spacing */
+.pastry-container {
+  padding: 40px 15px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Pastry 3-Column Grid */
+.pastry-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+    width: 100%;
+  margin-bottom: 3rem;
+}
+
+
+/* Card Container */
+.pastry-card {
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.pastry-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Image Wrapping & Badge */
+.pastry-img-box {
+  position: relative;
+  height: 190px;
+  overflow: hidden;
+}
+
+.pastry-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.pastry-card:hover .pastry-img {
+  transform: scale(1.06); /* Gentle image zoom */
+}
+
+.badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background-color: #ff6b6b;
+  color: white;
+  padding: 4px 12px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  border-radius: 12px;
+  text-transform: uppercase;
+}
+
+/* Card Content & Footer Alignment */
+.pastry-info {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.pastry-info h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.2rem;
+  color: #222;
+}
+
+.pastry-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 15px;
+}
+
+.pastry-footer .price {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+.pastry-footer .order-btn {
+  background-color: #25D366;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 0.9rem;
+  transition: background-color 0.2s ease;
+}
+
+.pastry-footer .order-btn:hover {
+  background-color: #1ebc57;
+}
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
